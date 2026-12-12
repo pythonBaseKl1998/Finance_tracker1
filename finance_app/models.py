@@ -5,3 +5,4 @@ class Category(models.Model):
 
 class Transaction(models.Model):
     pass
+
